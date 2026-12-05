@@ -1,280 +1,43 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Education - Class 10 Learning</title>
-<style>
-body {
-  font-family: Arial, sans-serif;
-  background: #eef4ff;
-  margin: 0;
-  padding: 15px;
-  color: #17233c;
-}
-header {
-  background: #2457c5;
-  color: white;
-  padding: 22px;
-  border-radius: 16px;
-  text-align: center;
-}
-.card {
-  background: white;
-  padding: 18px;
-  margin: 14px 0;
-  border-radius: 14px;
-}
-button {
-  background: #2457c5;
-  color: white;
-  border: 0;
-  padding: 13px;
-  margin: 5px;
-  border-radius: 9px;
-  font-size: 15px;
-}
-button:active { background: #173c91; }
-.item {
-  display: block;
-  width: 100%;
-  text-align: left;
-  margin: 8px 0;
-}
-.note {
-  background: #f3f6ff;
-  padding: 13px;
-  margin: 10px 0;
-  border-radius: 10px;
-  line-height: 1.6;
-}
-.answer {
-  display: block;
-  width: 100%;
-  text-align: left;
-  background: #e6edff;
-  color: #17233c;
-}
-#content { line-height: 1.6; }
-</style>
-</head>
+synopsis: `
+<h3>CBSE Class 10 – Real Numbers</h3>
 
-<body>
+Real numbers are all numbers that can be represented on the number line.
 
-<header>
-  <h1>📚 Education</h1>
-  <p>Learn Anything, Anywhere!</p>
-  <p>Class 10 Learning Centre</p>
-</header>
+<b>1. Natural Numbers:</b>
+1, 2, 3, 4, 5, ...
 
-<div class="card">
-  <h2>1. Select Your Board</h2>
-  <button onclick="selectBoard('CBSE')">CBSE</button>
-  <button onclick="selectBoard('AP State Board')">
-    AP State Board
-  </button>
-</div>
+<b>2. Whole Numbers:</b>
+0, 1, 2, 3, 4, ...
 
-<div class="card">
-  <h2 id="subjectTitle">2. Select Your Subject</h2>
-  <div id="subjects"></div>
-</div>
+<b>3. Integers:</b>
+..., -3, -2, -1, 0, 1, 2, 3, ...
 
-<div class="card">
-  <h2 id="chapterTitle">3. Select Your Chapter</h2>
-  <div id="chapters">First select your board and subject.</div>
-</div>
+<b>4. Rational Numbers:</b>
+Numbers that can be written as p/q, where p and q are integers and q is not zero.
 
-<div class="card" id="lessonCard">
-  <h2 id="lessonTitle">📖 Your Lessons</h2>
-  <div id="content">
-    Select a chapter to start learning.
-  </div>
-</div>
+Examples: 1/2, 3/4, -5/2.
 
-<script>
-let selectedBoard = "";
-let selectedSubject = "";
+<b>5. Irrational Numbers:</b>
+Numbers that cannot be written as p/q.
 
-const subjectLists = {
-  "CBSE": [
-    "Mathematics", "Science", "Social Science",
-    "English", "Hindi"
-  ],
-  "AP State Board": [
-    "Mathematics", "Physical Science",
-    "Biological Science", "Social Studies",
-    "English", "Telugu", "Hindi"
-  ]
-};
+Examples: √2, √3, π.
 
-// First sample lesson
-const lessons = {
-  "Real Numbers": {
-    synopsis: "Real numbers include rational and irrational numbers.",
-    notes: [
-      "Natural numbers: 1, 2, 3, 4, ...",
-      "Whole numbers: 0, 1, 2, 3, ...",
-      "Integers include negative numbers, zero and positive numbers.",
-      "Rational numbers can be written as p/q, where q is not zero.",
-      "Irrational numbers cannot be written as p/q.",
-      "The Fundamental Theorem of Arithmetic says every composite number has a unique prime factorisation, apart from the order of factors."
-    ],
-    formulas: [
-      "For two positive integers: HCF × LCM = Product of the two numbers."
-    ],
-    questions: [
-      {
-        q: "Which of these is an irrational number?",
-        options: ["2/3", "√2", "5", "0.25"],
-        answer: 1,
-        explanation: "√2 cannot be expressed as a ratio of two integers."
-      },
-      {
-        q: "What is the HCF of 12 and 18?",
-        options: ["2", "3", "6", "9"],
-        answer: 2,
-        explanation: "The common factors are 1, 2, 3 and 6. The highest is 6."
-      },
-      {
-        q: "Which number is neither positive nor negative?",
-        options: ["1", "-1", "0", "2"],
-        answer: 2,
-        explanation: "Zero is neither positive nor negative."
-      }
-    ]
-  }
-};
+<b>6. Prime Numbers:</b>
+Numbers having exactly two factors: 1 and itself.
 
-function selectBoard(board) {
-  selectedBoard = board;
-  selectedSubject = "";
+Examples: 2, 3, 5, 7.
 
-  document.getElementById("subjectTitle").textContent =
-    board + " - Select Subject";
+<b>7. Composite Numbers:</b>
+Numbers having more than two factors.
 
-  document.getElementById("subjects").innerHTML = "";
-  document.getElementById("chapters").innerHTML =
-    "Select a subject first.";
+Examples: 4, 6, 8, 9.
 
-  document.getElementById("content").innerHTML =
-    "Choose a chapter to view notes.";
+<b>8. Fundamental Theorem of Arithmetic:</b>
+Every composite number can be expressed as a product of prime numbers, uniquely apart from the order of the factors.
 
-  subjectLists[board].forEach(subject => {
-    const btn = document.createElement("button");
-    btn.textContent = subject;
-    btn.onclick = () => selectSubject(subject);
-    document.getElementById("subjects").appendChild(btn);
-  });
-}
+<b>9. Important Result:</b>
+For two positive integers a and b:
 
-function selectSubject(subject) {
-  selectedSubject = subject;
-
-  document.getElementById("chapterTitle").textContent =
-    subject + " - Chapters";
-
-  const area = document.getElementById("chapters");
-  area.innerHTML = "";
-
-  if (subject === "Mathematics") {
-    const btn = document.createElement("button");
-    btn.className = "item";
-    btn.textContent = "Chapter 1: Real Numbers";
-    btn.onclick = () => showLesson("Real Numbers");
-    area.appendChild(btn);
-  } else {
-    area.textContent =
-      "The chapter-wise " + subject +
-      " content will be added in the next lesson packs.";
-  }
-
-  document.getElementById("content").innerHTML =
-    "Choose a chapter to begin.";
-}
-
-function showLesson(name) {
-  const lesson = lessons[name];
-
-  document.getElementById("lessonTitle").textContent =
-    "📖 " + name;
-
-  let html = `
-    <div class="note">
-      <h3>Synopsis</h3>
-      ${lesson.synopsis}
-    </div>
-    <h3>Important Notes</h3>
-  `;
-
-  lesson.notes.forEach(note => {
-    html += `<div class="note">• ${note}</div>`;
-  });
-
-  html += "<h3>Important Formula</h3>";
-
-  lesson.formulas.forEach(formula => {
-    html += `<div class="note">${formula}</div>`;
-  });
-
-  html += "<h3>Important Questions</h3>";
-
-  lesson.questions.forEach((question, index) => {
-    html += `<div class="note">
-      <b>${index + 1}. ${question.q}</b><br>
-      ${question.answer + 1}. ${question.options[question.answer]}
-      <br><small>${question.explanation}</small>
-    </div>`;
-  });
-
-  html += `
-    <h3>📝 Practice Quiz</h3>
-    <div id="quiz"></div>
-    <button onclick="checkQuiz()">Submit Quiz</button>
-    <h3 id="result"></h3>
-  `;
-
-  document.getElementById("content").innerHTML = html;
-
-  let quiz = document.getElementById("quiz");
-
-  lesson.questions.forEach((question, index) => {
-    let html = `<div class="note">
-      <b>${index + 1}. ${question.q}</b>`;
-
-    question.options.forEach((option, optionIndex) => {
-      html += `
-        <label style="display:block;margin:9px">
-          <input type="radio" name="q${index}" value="${optionIndex}">
-          ${option}
-        </label>`;
-    });
-
-    html += "</div>";
-    quiz.innerHTML += html;
-  });
-}
-
-function checkQuiz() {
-  const lesson = lessons["Real Numbers"];
-  let score = 0;
-
-  lesson.questions.forEach((question, index) => {
-    const selected = document.querySelector(
-      'input[name="q' + index + '"]:checked'
-    );
-
-    if (selected && Number(selected.value) === question.answer) {
-      score++;
-    }
-  });
-
-  document.getElementById("result").textContent =
-    "Your score: " + score + " / " +
-    lesson.questions.length;
-}
-</script>
-
-</body>
-</html>
+HCF(a,b) × LCM(a,b) = a × b.
+`
