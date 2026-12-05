@@ -2,32 +2,38 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Education App</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-body {
-  font-family: Arial;
-  text-align: center;
-  background: #eef4ff;
-  padding: 15px;
-}
-h1 { color: #2457c5; }
-.card {
-  background: white;
-  padding: 20px;
-  margin: 12px 0;
-  border-radius: 15px;
-}
-button {
-  background: #2457c5;
-  color: white;
-  border: 0;
-  padding: 14px;
-  margin: 5px;
-  border-radius: 10px;
-  font-size: 16px;
-}
-</style>
+  <title>Education App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #eef4ff;
+      padding: 15px;
+    }
+    h1 { color: #2457c5; }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 12px 0;
+      border-radius: 15px;
+    }
+    button {
+      background: #2457c5;
+      color: white;
+      border: 0;
+      padding: 14px;
+      margin: 5px;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    .chapter {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      margin: 8px 0;
+    }
+  </style>
 </head>
 <body>
 
@@ -35,23 +41,87 @@ button {
 <p>Learn Anything, Anywhere!</p>
 
 <div class="card">
-<h2>Select Your Class</h2>
-<div id="classes"></div>
+  <h2>Select Your Class</h2>
+  <div id="classes"></div>
 </div>
 
 <div class="card">
-<h2 id="heading">Choose a class</h2>
-<div id="subjects"></div>
+  <h2 id="heading">Choose a class</h2>
+  <div id="subjects"></div>
+</div>
+
+<div class="card">
+  <h2 id="boardHeading">Lessons</h2>
+  <div id="boards"></div>
+  <div id="chapters"></div>
 </div>
 
 <script>
 const classArea = document.getElementById("classes");
 const subjectArea = document.getElementById("subjects");
+const boardArea = document.getElementById("boards");
+const chapterArea = document.getElementById("chapters");
 
 const subjects = [
-"Maths", "Science", "English",
-"Social Studies", "Hindi"
+  "Maths", "Science", "English",
+  "Social Studies", "Hindi"
 ];
+
+const cbseMaths = [
+  "Real Numbers",
+  "Polynomials",
+  "Pair of Linear Equations in Two Variables",
+  "Quadratic Equations",
+  "Arithmetic Progressions",
+  "Triangles",
+  "Coordinate Geometry",
+  "Introduction to Trigonometry",
+  "Some Applications of Trigonometry",
+  "Circles",
+  "Areas Related to Circles",
+  "Surface Areas and Volumes",
+  "Statistics",
+  "Probability"
+];
+
+const apMaths = [
+  "Real Numbers",
+  "Sets",
+  "Polynomials",
+  "Pair of Linear Equations in Two Variables",
+  "Quadratic Equations",
+  "Progressions",
+  "Similar Triangles",
+  "Coordinate Geometry",
+  "Tangents and Secants to a Circle",
+  "Mensuration",
+  "Trigonometry",
+  "Applications of Trigonometry",
+  "Probability",
+  "Statistics"
+];
+
+function showChapters(board) {
+  document.getElementById("boardHeading").textContent =
+    board + " - Class 10 Maths Chapters";
+
+  boardArea.innerHTML = "";
+  chapterArea.innerHTML = "";
+
+  const list = board === "CBSE" ? cbseMaths : apMaths;
+
+  list.forEach((chapter, index) => {
+    const btn = document.createElement("button");
+    btn.className = "chapter";
+    btn.textContent = "Chapter " + (index + 1) + ": " + chapter;
+
+    btn.onclick = function() {
+      alert(chapter + " lessons coming soon!");
+    };
+
+    chapterArea.appendChild(btn);
+  });
+}
 
 for (let i = 1; i <= 12; i++) {
   const btn = document.createElement("button");
@@ -62,13 +132,40 @@ for (let i = 1; i <= 12; i++) {
       "Class " + i + " Subjects";
 
     subjectArea.innerHTML = "";
+    boardArea.innerHTML = "";
+    chapterArea.innerHTML = "";
+    document.getElementById("boardHeading").textContent = "Lessons";
 
     subjects.forEach(function(subject) {
       const s = document.createElement("button");
       s.textContent = subject;
+
       s.onclick = function() {
-        alert(subject + " lessons coming soon!");
+        boardArea.innerHTML = "";
+        chapterArea.innerHTML = "";
+
+        if (i === 10 && subject === "Maths") {
+          document.getElementById("boardHeading").textContent =
+            "Select Your Board";
+
+          ["CBSE", "AP State Board"].forEach(function(board) {
+            const b = document.createElement("button");
+            b.textContent = board;
+
+            b.onclick = function() {
+              showChapters(board === "CBSE" ? "CBSE" : "AP State Board");
+            };
+
+            boardArea.appendChild(b);
+          });
+        } else {
+          document.getElementById("boardHeading").textContent =
+            subject + " lessons";
+
+          alert("More " + subject + " lessons coming soon!");
+        }
       };
+
       subjectArea.appendChild(s);
     });
   };
@@ -79,6 +176,3 @@ for (let i = 1; i <= 12; i++) {
 
 </body>
 </html>
-
-
-
