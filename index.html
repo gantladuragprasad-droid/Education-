@@ -3,42 +3,61 @@
 <html>
 <head>
   <title>Education App</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
     body {
       font-family: Arial;
       text-align: center;
       background: #eef4ff;
-      padding: 20px;
+      padding: 15px;
     }
     h1 { color: #2457c5; }
     .card {
       background: white;
       padding: 20px;
-      margin: 12px;
+      margin: 12px 0;
       border-radius: 15px;
+    }
+    .classes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
     }
     button {
       background: #2457c5;
       color: white;
-      padding: 12px 25px;
       border: 0;
+      padding: 16px 5px;
       border-radius: 10px;
+      font-size: 17px;
     }
   </style>
 </head>
 <body>
-  <h1>📚 Education</h1>
-  <p>Learn Anything, Anywhere!</p>
-  <div class="card">
-    <h2>Select Your Class</h2>
-    <button onclick="alert('Welcome to Education!')">
-      Start Learning
-    </button>
-  </div>
-  <div class="card">
-    <h3>Classes 1 to 12</h3>
-    <p>Study materials and quizzes coming soon!</p>
-  </div>
+
+<h1>📚 Education</h1>
+<p>Learn Anything, Anywhere!</p>
+
+<div class="card">
+  <h2>Select Your Class</h2>
+  <div class="classes" id="classes"></div>
+  <h3 id="message">Choose your class!</h3>
+</div>
+
+<script>
+  const area = document.getElementById("classes");
+
+  for (let i = 1; i <= 12; i++) {
+    const btn = document.createElement("button");
+    btn.textContent = "Class " + i;
+    btn.onclick = function() {
+      document.getElementById("message").textContent =
+        "You selected Class " + i + "!";
+    };
+    area.appendChild(btn);
+  }
+</script>
+
 </body>
 </html>
+
