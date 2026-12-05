@@ -110,7 +110,7 @@ function showChapters(board) {
 
   const list = board === "CBSE" ? cbseMaths : apMaths;
 
-  list.forEach((chapter, index) => {
+  list.forEach(function(chapter, index) {
     const btn = document.createElement("button");
     btn.className = "chapter";
     btn.textContent = "Chapter " + (index + 1) + ": " + chapter;
@@ -176,4 +176,3 @@ for (let i = 1; i <= 12; i++) {
 
 </body>
 </html>
-
