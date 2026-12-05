@@ -1,43 +1,307 @@
+// AP STATE BOARD — CLASS 10 MATHEMATICS — REAL NUMBERS
+// Replace ONLY the existing AP State Board Real Numbers "notes:" value
+// with the content below. Keep the surrounding comma and braces in your file.
+// This is original study material, with AP textbook topics first and extra
+// IIT-Foundation-style practice clearly marked. It is not an official IIT syllabus.
 
-synopsis: `
-<h3>CBSE Class 10 – Real Numbers</h3>
+notes: `
+<style>
+.rn-notes{font-family:Arial,sans-serif;line-height:1.65;color:#202536}
+.rn-notes h2{color:#174ea6;border-bottom:2px solid #dbe6ff;padding-bottom:6px}
+.rn-notes h3{color:#12665a;margin-top:22px}
+.rn-notes .formula{background:#eef4ff;border-left:4px solid #2864dc;padding:10px;margin:12px 0}
+.rn-notes .example{background:#f4f8f5;border:1px solid #cfe5d4;border-radius:8px;padding:12px;margin:12px 0}
+.rn-notes .warning{background:#fff6e5;border-left:4px solid #e49a16;padding:10px;margin:12px 0}
+.rn-notes .page{padding:10px 0 24px;margin-bottom:20px;border-bottom:1px dashed #aaa}
+.rn-notes table{border-collapse:collapse;width:100%;margin:12px 0}
+.rn-notes th,.rn-notes td{border:1px solid #aaa;padding:7px;text-align:left}
+</style>
+<div class="rn-notes">
 
-Real numbers are all numbers that can be represented on the number line.
+<div class="page">
+<h2>AP STATE BOARD — CLASS 10 MATHEMATICS</h2>
+<h2>CHAPTER 1: REAL NUMBERS</h2>
+<h3>Complete Study Notes + Foundation Enrichment</h3>
+<p><b>Learning targets</b></p>
+<ul>
+<li>Understand integers, rational numbers and irrational numbers.</li>
+<li>Use Euclid’s division lemma and algorithm to calculate HCF.</li>
+<li>Apply the Fundamental Theorem of Arithmetic.</li>
+<li>Find HCF and LCM by prime factorisation.</li>
+<li>Prove selected square roots are irrational.</li>
+<li>Understand terminating and recurring decimal expansions.</li>
+<li>Solve higher-level number theory problems.</li>
+</ul>
+<div class="warning"><b>Study order:</b> Sections marked AP SSC Core are the main school-level learning. Sections marked Foundation Challenge go beyond routine board exercises and are for deeper practice.</div>
+</div>
 
-<b>1. Natural Numbers:</b>
-1, 2, 3, 4, 5, ...
+<div class="page">
+<h2>1.1 THE NUMBER SYSTEM</h2>
+<h3>Natural numbers</h3>
+<p>Natural numbers are counting numbers: 1, 2, 3, 4, 5, ... . The set is written as N.</p>
+<h3>Whole numbers</h3>
+<p>Whole numbers include zero and all natural numbers: 0, 1, 2, 3, ... .</p>
+<h3>Integers</h3>
+<p>Integers include negative whole numbers, zero and positive whole numbers: ..., -3, -2, -1, 0, 1, 2, 3, ... . The set is written as Z.</p>
+<h3>Rational numbers</h3>
+<p>A number is rational if it can be written as p/q, where p and q are integers and q is not zero. Examples: 3/5, -7/4, 8, 0.25 and 0.333... .</p>
+<h3>Irrational numbers</h3>
+<p>A number is irrational if it cannot be expressed as p/q for integers p and q with q not zero. Examples include √2, √3, √5 and π.</p>
+<h3>Real numbers</h3>
+<p>All rational and irrational numbers together form the real numbers. Every real number corresponds to a point on the number line.</p>
+</div>
 
-<b>2. Whole Numbers:</b>
-0, 1, 2, 3, 4, ...
+<div class="page">
+<h2>1.2 CLASSIFICATION AND PROPERTIES</h2>
+<table><tr><th>Number type</th><th>Examples</th><th>Important point</th></tr>
+<tr><td>Natural</td><td>1, 2, 3</td><td>Counting numbers</td></tr>
+<tr><td>Whole</td><td>0, 1, 2</td><td>Includes zero</td></tr>
+<tr><td>Integer</td><td>-2, 0, 5</td><td>Includes negatives</td></tr>
+<tr><td>Rational</td><td>2/3, -4, 0.75</td><td>Can be written p/q</td></tr>
+<tr><td>Irrational</td><td>√2, π</td><td>Cannot be written p/q</td></tr>
+<tr><td>Real</td><td>All above</td><td>Rational or irrational</td></tr></table>
+<p><b>Inclusion:</b> Every natural number is a whole number; every whole number is an integer; every integer is rational; every rational number is real.</p>
+<p><b>Important:</b> The converse statements are not always true. For example, -2 is an integer but not a natural number.</p>
+<h3>Closure reminders</h3>
+<p>Integers are closed under addition, subtraction and multiplication, but not division. For example, 1 ÷ 2 = 1/2 is not an integer.</p>
+<p>Rational numbers are closed under addition, subtraction, multiplication and division by a non-zero rational number.</p>
+</div>
 
-<b>3. Integers:</b>
-..., -3, -2, -1, 0, 1, 2, 3, ...
+<div class="page">
+<h2>1.3 DIVISIBILITY, FACTORS AND MULTIPLES</h2>
+<p>An integer a divides b if b = ak for some integer k. We write a | b.</p>
+<p>Example: 4 | 28 because 28 = 4 × 7. But 4 does not divide 30 exactly.</p>
+<h3>Factors and multiples</h3>
+<p>A factor divides a number exactly. A multiple is obtained by multiplying a number by an integer.</p>
+<p>Factors of 18: 1, 2, 3, 6, 9, 18. First positive multiples of 6: 6, 12, 18, 24, ... .</p>
+<h3>Prime and composite numbers</h3>
+<p>A prime number is an integer greater than 1 with exactly two positive factors: 1 and itself. Examples: 2, 3, 5, 7, 11.</p>
+<p>A composite number is an integer greater than 1 with more than two positive factors. Examples: 4, 6, 8, 9, 10.</p>
+<div class="warning">The number 1 is neither prime nor composite. The number 2 is the only even prime number.</div>
+<h3>Divisibility tests</h3>
+<ul><li>2: last digit is 0, 2, 4, 6 or 8.</li><li>3: sum of digits is divisible by 3.</li><li>4: last two digits form a number divisible by 4.</li><li>5: last digit is 0 or 5.</li><li>9: sum of digits is divisible by 9.</li><li>10: last digit is 0.</li><li>11: difference between alternating digit sums is 0 or a multiple of 11.</li></ul>
+</div>
 
-<b>4. Rational Numbers:</b>
-Numbers that can be written as p/q, where p and q are integers and q is not zero.
+<div class="page">
+<h2>1.4 EUCLID’S DIVISION LEMMA — AP SSC CORE</h2>
+<p>For any two positive integers a and b, there exist unique integers q and r such that:</p>
+<div class="formula"><b>a = bq + r, where 0 ≤ r &lt; b</b></div>
+<p>a is the dividend, b is the divisor, q is the quotient and r is the remainder.</p>
+<div class="example"><b>Example:</b> Divide 47 by 6.<br>47 = 6 × 7 + 5.<br>Dividend = 47, divisor = 6, quotient = 7, remainder = 5. Notice 0 ≤ 5 &lt; 6.</div>
+<p>The remainder must always be non-negative and smaller than the divisor when a and b are positive.</p>
+<h3>Another example</h3>
+<p>Express 125 in the form 8q + r.</p>
+<p>125 = 8 × 15 + 5. Therefore q = 15 and r = 5.</p>
+<h3>Why is the remainder smaller?</h3>
+<p>If the remainder were equal to or greater than the divisor, another complete group of the divisor could be taken out. Then the quotient would not yet be the final quotient.</p>
+</div>
 
-Examples: 1/2, 3/4, -5/2.
+<div class="page">
+<h2>1.5 EUCLID’S DIVISION ALGORITHM</h2>
+<p>The Euclidean algorithm repeatedly applies the division lemma. The HCF is the last non-zero remainder.</p>
+<div class="example"><b>Find HCF of 135 and 225.</b><br>225 = 135 × 1 + 90<br>135 = 90 × 1 + 45<br>90 = 45 × 2 + 0<br>Last non-zero remainder = 45.<br><b>HCF = 45.</b></div>
+<h3>Algorithm steps</h3>
+<ol><li>Divide the larger number by the smaller number.</li><li>If remainder is zero, the divisor is the HCF.</li><li>If remainder is not zero, divide the previous divisor by the remainder.</li><li>Repeat until remainder becomes zero.</li><li>The last non-zero remainder is the HCF.</li></ol>
+<h3>Worked example: HCF of 867 and 255</h3>
+<p>867 = 255 × 3 + 102<br>255 = 102 × 2 + 51<br>102 = 51 × 2 + 0<br>Therefore HCF = 51.</p>
+<div class="warning">Do not stop at the first remainder. Continue until the remainder becomes zero.</div>
+</div>
 
-<b>5. Irrational Numbers:</b>
-Numbers that cannot be written as p/q.
+<div class="page">
+<h2>1.6 WHY THE EUCLIDEAN ALGORITHM WORKS</h2>
+<p>Suppose a = bq + r. Any common divisor of a and b also divides r because r = a − bq.</p>
+<p>Conversely, any common divisor of b and r also divides a because a = bq + r.</p>
+<p>Therefore the common divisors of (a,b) are exactly the common divisors of (b,r). Hence:</p>
+<div class="formula">HCF(a,b) = HCF(b,r)</div>
+<p>Repeated application does not change the HCF. When the remainder becomes zero, the last non-zero divisor is the HCF.</p>
+<h3>Example using the reasoning</h3>
+<p>For 56 and 42: 56 = 42 × 1 + 14. Thus HCF(56,42) = HCF(42,14) = 14.</p>
+<p>This is the mathematical reason behind the algorithm, not merely a shortcut to memorise.</p>
+</div>
 
-Examples: √2, √3, π.
+<div class="page">
+<h2>1.7 FUNDAMENTAL THEOREM OF ARITHMETIC</h2>
+<p><b>Statement:</b> Every composite positive integer can be expressed as a product of primes, and this factorisation is unique apart from the order of the factors.</p>
+<p>Example: 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5.</p>
+<p>Another order, 60 = 5 × 3 × 2 × 2, represents the same prime factorisation.</p>
+<h3>Prime factorisation tree</h3>
+<p>To factorise 84: 84 = 2 × 42 = 2 × 2 × 21 = 2² × 3 × 7.</p>
+<p>To factorise 150: 150 = 2 × 75 = 2 × 3 × 25 = 2 × 3 × 5².</p>
+<h3>Why prime factorisation is useful</h3>
+<ul><li>It gives HCF and LCM.</li><li>It helps identify perfect squares and cubes.</li><li>It helps study divisibility.</li><li>It is used in proofs about irrational numbers.</li></ul>
+</div>
 
-<b>6. Prime Numbers:</b>
-Numbers having exactly two factors: 1 and itself.
+<div class="page">
+<h2>1.8 HCF BY PRIME FACTORISATION</h2>
+<p>Write each number as a product of prime powers. For HCF, select only common prime factors with the smallest powers.</p>
+<div class="formula">HCF = product of common primes raised to their minimum exponents.</div>
+<div class="example"><b>Find HCF of 72 and 120.</b><br>72 = 2³ × 3²<br>120 = 2³ × 3 × 5<br>Common primes: 2 and 3.<br>Smallest powers: 2³ and 3¹.<br>HCF = 2³ × 3 = 8 × 3 = <b>24</b>.</div>
+<h3>Three-number example</h3>
+<p>Find HCF of 24, 60 and 84.</p>
+<p>24 = 2³ × 3; 60 = 2² × 3 × 5; 84 = 2² × 3 × 7.</p>
+<p>Common prime factors with minimum powers: 2² × 3 = 12. HCF = 12.</p>
+</div>
 
-Examples: 2, 3, 5, 7.
+<div class="page">
+<h2>1.9 LCM BY PRIME FACTORISATION</h2>
+<p>For LCM, include every prime factor appearing in any number, using the greatest exponent.</p>
+<div class="formula">LCM = product of all primes raised to their maximum exponents.</div>
+<div class="example"><b>Find LCM of 72 and 120.</b><br>72 = 2³ × 3²<br>120 = 2³ × 3 × 5<br>Take greatest powers: 2³ × 3² × 5.<br>LCM = 8 × 9 × 5 = <b>360</b>.</div>
+<h3>HCF versus LCM</h3>
+<table><tr><th>HCF</th><th>LCM</th></tr><tr><td>Common prime factors only</td><td>All prime factors</td></tr><tr><td>Smallest powers</td><td>Greatest powers</td></tr><tr><td>Cannot exceed the smaller positive number</td><td>Cannot be smaller than the larger positive number</td></tr></table>
+</div>
 
-<b>7. Composite Numbers:</b>
-Numbers having more than two factors.
+<div class="page">
+<h2>1.10 PRODUCT RELATION BETWEEN HCF AND LCM</h2>
+<p>For two positive integers a and b:</p>
+<div class="formula"><b>HCF(a,b) × LCM(a,b) = a × b</b></div>
+<div class="example"><b>Example:</b> HCF of two numbers is 12 and their product is 4320. Find their LCM.<br>LCM = 4320 ÷ 12 = <b>360</b>.</div>
+<div class="example"><b>Example:</b> Two numbers are 18 and 30.<br>HCF = 6. LCM = (18 × 30) ÷ 6 = 90.</div>
+<div class="warning">This simple product relation is for two positive integers. Do not apply HCF × LCM = product of all three numbers for three integers.</div>
+<h3>Foundation note</h3>
+<p>If a = g m and b = g n, where g = HCF(a,b) and HCF(m,n)=1, then LCM(a,b)=gmn. This gives g × LCM = (gm)(gn)=ab.</p>
+</div>
 
-Examples: 4, 6, 8, 9.
+<div class="page">
+<h2>1.11 APPLICATIONS OF HCF AND LCM</h2>
+<h3>When to use HCF</h3>
+<p>Use HCF when dividing items into the greatest possible equal groups, making the largest equal pieces, or finding the greatest measure that exactly divides given lengths.</p>
+<div class="example"><b>Example:</b> Ropes of 48 m and 60 m are cut into equal pieces of maximum length. Maximum length = HCF(48,60) = 12 m.</div>
+<h3>When to use LCM</h3>
+<p>Use LCM when repeated events must happen together again, or when finding the smallest quantity divisible by several given numbers.</p>
+<div class="example"><b>Example:</b> Two bells ring every 12 and 18 minutes. If they ring together now, they ring together again after LCM(12,18)=36 minutes.</div>
+<h3>Decision clue</h3>
+<p>Greatest equal size usually suggests HCF. First/smallest common time or quantity usually suggests LCM.</p>
+</div>
 
-<b>8. Fundamental Theorem of Arithmetic:</b>
-Every composite number can be expressed as a product of prime numbers, uniquely apart from the order of the factors.
+<div class="page">
+<h2>1.12 PROVING √2 IS IRRATIONAL</h2>
+<p><b>Proof by contradiction:</b> Assume √2 is rational. Then √2 = a/b, where a and b are coprime integers and b ≠ 0.</p>
+<p>Squaring: 2 = a²/b², so a² = 2b². Thus 2 divides a². Since 2 is prime, 2 divides a. Let a = 2k.</p>
+<p>Substitute: 4k² = 2b², so b² = 2k². Thus 2 divides b², and therefore 2 divides b.</p>
+<p>So 2 divides both a and b. This contradicts the assumption that a and b are coprime.</p>
+<p>Therefore √2 is irrational.</p>
+<div class="warning">In a proof, state the contradiction clearly: a and b have a common factor 2, but they were chosen to be coprime.</div>
+</div>
 
-<b>9. Important Result:</b>
-For two positive integers a and b:
+<div class="page">
+<h2>1.13 PROVING √3 AND √5 ARE IRRATIONAL</h2>
+<h3>Proof for √3</h3>
+<p>Assume √3 = a/b in lowest terms. Squaring gives a² = 3b². Therefore 3 divides a², so 3 divides a. Write a=3k. Then 9k²=3b², giving b²=3k². Hence 3 divides b. This contradicts coprimality. Thus √3 is irrational.</p>
+<h3>Proof for √5</h3>
+<p>Assume √5 = a/b in lowest terms. Then a²=5b². Thus 5 divides a², so 5 divides a. Put a=5k. Substitution gives b²=5k², so 5 divides b. This contradicts coprimality. Therefore √5 is irrational.</p>
+<h3>General result</h3>
+<p>For every prime number p, √p is irrational. The proof uses the fact that if prime p divides a², then p divides a.</p>
+</div>
 
-HCF(a,b) × LCM(a,b) = a × b.
-`
+<div class="page">
+<h2>1.14 A USEFUL PRIME DIVISIBILITY LEMMA</h2>
+<p><b>Lemma:</b> If p is prime and p divides a², then p divides a.</p>
+<p>Reason: Write the prime factorisation of a. The prime factors of a² are the same primes, with their exponents doubled. If p divides a², p must occur among the prime factors of a. Hence p divides a.</p>
+<h3>Example</h3>
+<p>If 7 divides 196, then 196 = 14². The lemma tells us 7 divides 14.</p>
+<h3>Foundation extension</h3>
+<p>A stronger result is Euclid’s lemma: if a prime p divides a product xy, then p divides x or p divides y. This result is central to unique prime factorisation.</p>
+<div class="warning">Do not confuse “p divides a²” with “p divides a” for a composite p. The prime condition matters.</div>
+</div>
+
+<div class="page">
+<h2>1.15 PROVING EXPRESSIONS ARE IRRATIONAL</h2>
+<h3>Example: 3 + √2</h3>
+<p>Assume 3+√2 is rational. Subtracting rational number 3 gives √2 = (3+√2)−3, which would be rational. But √2 is irrational. Contradiction. Therefore 3+√2 is irrational.</p>
+<h3>Example: 5 − 2√3</h3>
+<p>Assume 5−2√3 is rational, say r. Then 2√3=5−r is rational. Dividing by 2 gives √3 rational, a contradiction. Hence 5−2√3 is irrational.</p>
+<h3>General rule</h3>
+<p>A non-zero rational multiple of an irrational number is irrational. The sum of a rational number and an irrational number is irrational.</p>
+<div class="warning">The sum of two irrational numbers is not always irrational: √2 + (−√2) = 0. Always check the expression.</div>
+</div>
+
+<div class="page">
+<h2>1.16 DECIMAL EXPANSIONS OF RATIONAL NUMBERS</h2>
+<p>Every rational number p/q in lowest terms has either a terminating decimal expansion or a non-terminating recurring decimal expansion.</p>
+<h3>Terminating decimal</h3>
+<p>Examples: 1/2 = 0.5; 3/8 = 0.375; 7/20 = 0.35.</p>
+<h3>Non-terminating recurring decimal</h3>
+<p>Examples: 1/3 = 0.333...; 2/11 = 0.181818... . A block of digits repeats forever.</p>
+<h3>Non-terminating non-recurring decimal</h3>
+<p>Irrational numbers have decimal expansions that neither terminate nor repeat periodically. Examples include √2 and π.</p>
+</div>
+
+<div class="page">
+<h2>1.17 TERMINATING DECIMAL TEST</h2>
+<p>Write p/q in lowest terms. Its decimal expansion terminates if and only if the prime factorisation of q contains no primes other than 2 and 5.</p>
+<div class="formula">q = 2ᵐ × 5ⁿ, where m,n are non-negative integers.</div>
+<div class="example"><b>Example 1:</b> 13/40. Since 40=2³×5, the decimal terminates. 13/40=0.325.</div>
+<div class="example"><b>Example 2:</b> 7/30. Since 30=2×3×5 contains prime factor 3, the decimal does not terminate; it repeats.</div>
+<div class="example"><b>Example 3:</b> 21/150 = 7/50 after reducing. 50=2×5², so it terminates: 0.14.</div>
+<div class="warning">Always reduce the fraction to lowest terms before applying the test.</div>
+</div>
+
+<div class="page">
+<h2>1.18 WHY THE DECIMAL TEST WORKS</h2>
+<p>A terminating decimal has a denominator that is a power of 10 after conversion. For example, 0.375 = 375/1000.</p>
+<p>Since 10 = 2×5, every power of 10 has only prime factors 2 and 5.</p>
+<p>If p/q is in lowest terms and terminates, q must divide some power of 10. Therefore q can contain only 2s and 5s.</p>
+<p>Conversely, if q=2ᵐ5ⁿ, choose a sufficiently large power 10ᵏ=2ᵏ5ᵏ so that k is at least m and n. Then p/q can be written with denominator 10ᵏ, so its decimal terminates.</p>
+<h3>Practice classification</h3>
+<ul><li>9/125: terminating, because 125=5³.</li><li>11/24: recurring, because 24 includes 3.</li><li>17/200: terminating, because 200=2³×5².</li><li>13/45: recurring, because 45 includes 3.</li></ul>
+</div>
+
+<div class="page">
+<h2>1.19 FOUNDATION: PRIME EXPONENTS</h2>
+<p>Prime factorisation can be written using exponents. Example: 360 = 2³ × 3² × 5.</p>
+<p>For a positive integer n = p₁ᵃ¹p₂ᵃ²...pₖᵃᵏ, its number of positive divisors is:</p>
+<div class="formula">d(n) = (a₁+1)(a₂+1)...(aₖ+1)</div>
+<div class="example"><b>Example:</b> 360=2³×3²×5¹. Number of positive divisors = (3+1)(2+1)(1+1)=4×3×2=24.</div>
+<h3>Why?</h3>
+<p>For each prime, a divisor may use any exponent from zero up to the exponent in n. The choices are independent, so multiply the numbers of choices.</p>
+<p>This is a Foundation enrichment topic and a useful bridge to number theory.</p>
+</div>
+
+<div class="page">
+<h2>1.20 FOUNDATION: PERFECT SQUARES</h2>
+<p>A positive integer is a perfect square if every exponent in its prime factorisation is even.</p>
+<div class="example"><b>Example:</b> 900 = 2²×3²×5², so 900 is a perfect square. √900=30.</div>
+<div class="example"><b>Example:</b> 540 = 2²×3³×5. The exponents are not all even, so 540 is not a perfect square.</div>
+<h3>Smallest multiplier to make a square</h3>
+<p>Make every prime exponent even by multiplying by primes whose exponents are currently odd.</p>
+<p>For 540=2²×3³×5¹, multiply by 3×5=15. Then 540×15=8100=90².</p>
+<h3>Smallest divisor to make a square</h3>
+<p>Divide by one copy of each prime with an odd exponent. For 540, divide by 3×5=15. Then 540/15=36=6².</p>
+</div>
+
+<div class="page">
+<h2>1.21 FOUNDATION: PERFECT CUBES</h2>
+<p>A positive integer is a perfect cube if every prime exponent is a multiple of 3.</p>
+<div class="example"><b>Example:</b> 2³×3⁶×5³ is a perfect cube.</div>
+<p>For a number with prime exponents, make each exponent a multiple of 3 by adding or removing prime factors.</p>
+<div class="example"><b>Example:</b> 72=2³×3². Multiply by 3 to get 2³×3³=216=6³.</div>
+<h3>Challenge</h3>
+<p>Find the smallest positive integer by which 500 must be multiplied to become a perfect cube.</p>
+<p>500=2²×5³. The exponent of 2 must increase from 2 to 3. Multiply by 2. The result is 1000=10³.</p>
+</div>
+
+<div class="page">
+<h2>1.22 FOUNDATION: TRAILING ZEROES</h2>
+<p>A trailing zero is produced by a factor 10 = 2×5. In a factorial, there are usually more factors of 2 than factors of 5. Count the factors of 5.</p>
+<div class="formula">Number of trailing zeroes in n! = floor(n/5)+floor(n/25)+floor(n/125)+...</div>
+<div class="example"><b>Example:</b> Trailing zeroes in 100! = 20+4=24. Higher terms are zero.</div>
+<p>Why add 4 from 25? Each multiple of 25 contributes an extra factor of 5.</p>
+<h3>Challenge</h3>
+<p>How many trailing zeroes are in 50!? Answer: floor(50/5)+floor(50/25)=10+2=12.</p>
+<p>This is an enrichment application of prime factorisation, not a basic AP textbook exercise.</p>
+</div>
+
+<div class="page">
+<h2>1.23 FOUNDATION: CONSECUTIVE INTEGERS</h2>
+<p>Any two consecutive integers have HCF 1. If a number divides both n and n+1, it also divides their difference 1. Therefore their only positive common divisor is 1.</p>
+<p>More generally, HCF(n,n+1)=1.</p>
+<h3>Consecutive even and odd numbers</h3>
+<p>Consecutive even integers 2n and 2n+2 have HCF 2. Consecutive odd integers 2n+1 and 2n+3 have HCF 1, because any common divisor divides their difference 2 and is odd.</p>
+<h3>Example</h3>
+<p>HCF(101,102)=1. HCF(48,50)=2.</p>
+</div>
+
+<div class="page">
+<h2>1.24 FOUNDATION: COPRIME NUMBERS</h2>
+<p>Two positive integers are coprime if their HC
